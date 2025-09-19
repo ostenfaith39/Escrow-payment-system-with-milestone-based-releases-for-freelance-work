@@ -411,7 +411,6 @@
     }))
     
     (ok true)))
-
 ;; Cancel project (before it starts or by mutual agreement)
 (define-public (cancel-project (project-id uint))
   (let ((project (unwrap! (map-get? projects project-id) ERR-NOT-FOUND)))
