@@ -231,7 +231,6 @@
     (var-set project-counter project-id)
     
     (ok project-id)))
-
 ;; Fund the project (client deposits money)
 (define-public (fund-project (project-id uint))
   (let ((project (unwrap! (map-get? projects project-id) ERR-NOT-FOUND)))
