@@ -430,7 +430,6 @@
     (map-set projects project-id (merge project {state: STATE-CANCELLED}))
     
     (ok true)))
-
 ;; Rate and provide feedback
 (define-public (rate-project (project-id uint) (rating uint) (feedback (string-ascii 300)))
   (let ((project (unwrap! (map-get? projects project-id) ERR-NOT-FOUND)))
