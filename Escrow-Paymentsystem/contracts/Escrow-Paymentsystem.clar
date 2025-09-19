@@ -351,7 +351,6 @@
       }))
     
     (ok true)))
-
 ;; Initiate dispute
 (define-public (initiate-dispute (project-id uint) (reason (string-ascii 300)))
   (let ((project (unwrap! (map-get? projects project-id) ERR-NOT-FOUND)))
