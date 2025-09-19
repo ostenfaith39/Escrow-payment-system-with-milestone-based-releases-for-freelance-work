@@ -265,7 +265,6 @@
       true)
     
     (ok true)))
-
 ;; Submit milestone for approval
 (define-public (submit-milestone (project-id uint) (milestone-id uint) (submission-notes (string-ascii 300)))
   (let (
