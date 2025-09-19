@@ -285,7 +285,6 @@
       }))
     
     (ok true)))
-
 ;; Approve milestone (client approves freelancer's work)
 (define-public (approve-milestone (project-id uint) (milestone-id uint))
   (let (
