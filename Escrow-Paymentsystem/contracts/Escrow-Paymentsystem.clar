@@ -374,7 +374,6 @@
     (map-set projects project-id (merge project {state: STATE-DISPUTED}))
     
     (ok true)))
-
 ;; Resolve dispute (only contract owner)
 (define-public (resolve-dispute (project-id uint) (award-to principal) (amount uint) (resolution (string-ascii 300)))
   (let (
