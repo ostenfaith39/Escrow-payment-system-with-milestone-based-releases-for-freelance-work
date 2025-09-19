@@ -179,7 +179,6 @@
   {title: title, desc: desc, amount: amount, due: due})
 
 ;; Public functions
-
 ;; Create a new project with milestones
 (define-public (create-project 
   (freelancer principal)
