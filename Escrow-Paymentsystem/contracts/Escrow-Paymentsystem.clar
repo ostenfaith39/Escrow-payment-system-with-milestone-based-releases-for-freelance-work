@@ -246,7 +246,6 @@
     (map-set projects project-id (merge project {state: STATE-FUNDED}))
     
     (ok true)))
-
 ;; Start project (freelancer accepts)
 (define-public (start-project (project-id uint))
   (let ((project (unwrap! (map-get? projects project-id) ERR-NOT-FOUND)))
