@@ -331,7 +331,6 @@
             true)))
       
       (ok true))))
-
 ;; Reject milestone
 (define-public (reject-milestone (project-id uint) (milestone-id uint) (reason (string-ascii 300)))
   (let (
